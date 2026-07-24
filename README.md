@@ -1,6 +1,6 @@
 # Jason Hall
-> *Website — jhall.online*
-> *Linkedin — linkedin.com/in/jasonrayhall*
+- *Website — jhall.online*
+- *Linkedin — linkedin.com/in/jasonrayhall*
 ---
 
 **Cyber Security Engineer**  
