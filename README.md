@@ -1,5 +1,5 @@
 # Jason Hall
-*jhall.online* | *linkedin.com/in/jasonrayhall*
+*https://jhall.online*
 ---
 **Cyber Security Engineer**  
 Governance • Risk • Compliance • Security Engineering
