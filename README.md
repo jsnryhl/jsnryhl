@@ -1,6 +1,8 @@
 # Jason Hall
 *https://jhall.online*
 
+[Résumé (PDF)](https://jhall.online/Jason-Hall-Resume.pdf)
+
 ---
 ## **Cyber Security Engineer**  
 Governance • Risk • Compliance • Security Engineering
